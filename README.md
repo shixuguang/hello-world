@@ -2,7 +2,7 @@
 
 #### deploy using cpd-cli
 ```
-    cpd-cli manage create-gitapp-application --cpd_instance_ns=zen 
+    cpd-cli manage create-dockerfile-application --cpd_instance_ns=zen 
           --app_name=hello-world  
           --app_port=8443
           --repo_url=https://github.com/shixuguang/hello-world.git
