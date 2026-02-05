@@ -3,15 +3,15 @@ import ssl
 
 app = Flask(__name__)
 
-@app.route('/hello-world')
+@app.rout('/hello-world')
 def hello_world():
     return 'hello world!'
 
-@app.route('/live')
+@app.rout('/live')
 def live():
     return 'live!'
 
-@app.route('/ready')
+@app.rout('/ready')
 def ready():
     return 'ready!'
 
